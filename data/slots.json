@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:59:28.884Z",
+  "generatedAt": "2026-12-01T20:04:29.486Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -4604,11 +4604,6 @@
             "https://wackedlive.fr/wp-content/uploads/2024/01/STUDIO-3-10-GA.jpg"
           ],
           "days": {
-            "2026-12-01": [
-              {
-                "time": "23:00"
-              }
-            ],
             "2026-12-02": [
               {
                 "time": "10:00"
