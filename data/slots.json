@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:20:55.662Z",
+  "generatedAt": "2026-12-01T21:41:17.123Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -17957,11 +17957,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
           "days": {
-            "2026-12-01": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-02": [
               {
                 "time": "10:00"
