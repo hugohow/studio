@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:24:29.992Z",
+  "generatedAt": "2026-12-03T21:43:45.483Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -869,12 +869,6 @@
           ],
           "days": {
             "2026-12-04": [
-              {
-                "time": "10:00"
-              },
-              {
-                "time": "11:00"
-              },
               {
                 "time": "12:00"
               },
@@ -2748,6 +2742,12 @@
             "2026-12-20": [
               {
                 "time": "10:00"
+              },
+              {
+                "time": "13:00"
+              },
+              {
+                "time": "14:00"
               },
               {
                 "time": "15:00"
@@ -16007,11 +16007,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-03": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-04": [
               {
                 "time": "10:00"
@@ -16378,11 +16373,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-03": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-04": [
               {
                 "time": "10:00"
@@ -16836,11 +16826,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-03": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-04": [
               {
                 "time": "13:00"
@@ -17307,11 +17292,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
           "days": {
-            "2026-12-03": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-04": [
               {
                 "time": "10:00"
