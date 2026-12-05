@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:03:54.895Z",
+  "generatedAt": "2026-12-05T18:19:10.835Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -9191,11 +9191,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-16-image-3.jpeg"
           ],
           "days": {
-            "2026-12-05": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-07": [
               {
                 "time": "22:00"
@@ -10592,11 +10587,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-18-image-3.jpeg"
           ],
           "days": {
-            "2026-12-05": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-07": [
               {
                 "time": "22:00"
@@ -15838,6 +15828,35 @@
                 "time": "22:30"
               }
             ],
+            "2026-12-08": [
+              {
+                "time": "11:00"
+              },
+              {
+                "time": "11:30"
+              },
+              {
+                "time": "12:00"
+              },
+              {
+                "time": "16:00"
+              },
+              {
+                "time": "16:30"
+              },
+              {
+                "time": "17:00"
+              },
+              {
+                "time": "17:30"
+              },
+              {
+                "time": "18:00"
+              },
+              {
+                "time": "18:30"
+              }
+            ],
             "2026-12-09": [
               {
                 "time": "13:30"
@@ -15960,10 +15979,13 @@
             ],
             "2026-12-15": [
               {
-                "time": "14:30"
+                "time": "15:00"
               },
               {
-                "time": "15:00"
+                "time": "15:30"
+              },
+              {
+                "time": "16:00"
               }
             ],
             "2026-12-17": [
