@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:18:55.039Z",
+  "generatedAt": "2026-12-08T21:39:16.652Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7267,9 +7267,6 @@
               },
               {
                 "time": "16:00"
-              },
-              {
-                "time": "22:00"
               }
             ],
             "2026-12-16": [
@@ -16083,11 +16080,6 @@
             "http://www.studiohbs.com/img/solo_hbs.jpg"
           ],
           "days": {
-            "2026-12-08": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-09": [
               {
                 "time": "22:00"
@@ -17432,11 +17424,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-08": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-09": [
               {
                 "time": "10:00"
@@ -17817,11 +17804,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
           "days": {
-            "2026-12-08": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-09": [
               {
                 "time": "10:00"
