@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:19:48.450Z",
+  "generatedAt": "2026-12-08T13:40:11.204Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -11341,6 +11341,11 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-19-image-3.jpeg"
           ],
           "days": {
+            "2026-12-08": [
+              {
+                "time": "22:00"
+              }
+            ],
             "2026-12-09": [
               {
                 "time": "22:00"
@@ -12272,11 +12277,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-20-image-2.jpeg"
           ],
           "days": {
-            "2026-12-08": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-09": [
               {
                 "time": "10:00"
@@ -14695,24 +14695,6 @@
           "days": {
             "2026-12-09": [
               {
-                "time": "12:00"
-              },
-              {
-                "time": "12:30"
-              },
-              {
-                "time": "13:00"
-              },
-              {
-                "time": "13:30"
-              },
-              {
-                "time": "14:00"
-              },
-              {
-                "time": "14:30"
-              },
-              {
                 "time": "15:00"
               }
             ],
@@ -16236,20 +16218,9 @@
             "http://www.studiohbs.com/img/standard_hbs.jpg"
           ],
           "days": {
-            "2026-12-08": [
-              {
-                "time": "17:30"
-              }
-            ],
             "2026-12-09": [
               {
                 "time": "12:30"
-              },
-              {
-                "time": "13:00"
-              },
-              {
-                "time": "13:30"
               }
             ],
             "2026-12-11": [
@@ -16453,9 +16424,6 @@
           ],
           "days": {
             "2026-12-08": [
-              {
-                "time": "14:30"
-              },
               {
                 "time": "15:00"
               },
@@ -17400,11 +17368,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-08": [
-              {
-                "time": "14:30"
-              }
-            ],
             "2026-12-09": [
               {
                 "time": "10:00"
@@ -18677,9 +18640,6 @@
           ],
           "days": {
             "2026-12-08": [
-              {
-                "time": "14:30"
-              },
               {
                 "time": "15:00"
               },
