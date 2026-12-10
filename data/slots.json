@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:52:07.298Z",
+  "generatedAt": "2026-12-10T23:12:32.379Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -588,6 +588,9 @@
               },
               {
                 "time": "13:00"
+              },
+              {
+                "time": "14:00"
               },
               {
                 "time": "15:00"
@@ -6523,23 +6526,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-11-image-4.jpeg"
           ],
           "days": {
-            "2026-12-12": [
-              {
-                "time": "17:30"
-              },
-              {
-                "time": "18:00"
-              },
-              {
-                "time": "18:30"
-              },
-              {
-                "time": "19:00"
-              },
-              {
-                "time": "20:00"
-              }
-            ],
             "2026-12-14": [
               {
                 "time": "22:00"
@@ -8170,22 +8156,13 @@
                 "time": "11:00"
               },
               {
-                "time": "11:30"
+                "time": "16:30"
               },
               {
-                "time": "12:00"
+                "time": "17:00"
               },
               {
-                "time": "12:30"
-              },
-              {
-                "time": "13:00"
-              },
-              {
-                "time": "13:30"
-              },
-              {
-                "time": "14:00"
+                "time": "17:30"
               },
               {
                 "time": "18:00"
