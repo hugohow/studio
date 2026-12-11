@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:46:54.509Z",
+  "generatedAt": "2026-12-11T22:07:20.421Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -15710,14 +15710,6 @@
             "http://www.studiohbs.com/img/grand_hbs.jpg"
           ],
           "days": {
-            "2026-12-12": [
-              {
-                "time": "18:30"
-              },
-              {
-                "time": "19:00"
-              }
-            ],
             "2026-12-14": [
               {
                 "time": "10:30"
