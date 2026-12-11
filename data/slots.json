@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:26:28.006Z",
+  "generatedAt": "2026-12-11T21:36:40.446Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -6936,17 +6936,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-12-image-4.jpeg"
           ],
           "days": {
-            "2026-12-12": [
-              {
-                "time": "12:00"
-              },
-              {
-                "time": "12:30"
-              },
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-14": [
               {
                 "time": "15:00"
@@ -16534,11 +16523,6 @@
             "http://www.studiohbs.com/img/standard_hbs.jpg"
           ],
           "days": {
-            "2026-12-12": [
-              {
-                "time": "13:30"
-              }
-            ],
             "2026-12-13": [
               {
                 "time": "11:30"
@@ -16808,11 +16792,6 @@
             "http://www.studiohbs.com/img/standard_hbs.jpg"
           ],
           "days": {
-            "2026-12-11": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-13": [
               {
                 "time": "14:00"
@@ -17141,11 +17120,6 @@
             "http://www.studiohbs.com/img/solo_hbs.jpg"
           ],
           "days": {
-            "2026-12-11": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-12": [
               {
                 "time": "15:30"
@@ -18040,11 +18014,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-11": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-12": [
               {
                 "time": "20:00"
@@ -18382,11 +18351,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-11": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-12": [
               {
                 "time": "14:00"
@@ -18620,11 +18584,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
           "days": {
-            "2026-12-11": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-12": [
               {
                 "time": "13:00"
@@ -18944,11 +18903,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-11": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-12": [
               {
                 "time": "18:00"
