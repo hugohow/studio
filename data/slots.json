@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:34:35.693Z",
+  "generatedAt": "2026-12-12T14:44:47.403Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -10201,11 +10201,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-17-image-2.jpeg"
           ],
           "days": {
-            "2026-12-13": [
-              {
-                "time": "20:00"
-              }
-            ],
             "2026-12-14": [
               {
                 "time": "10:00"
