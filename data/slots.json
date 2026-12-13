@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:13:04.829Z",
+  "generatedAt": "2026-12-13T12:18:11.351Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -3833,9 +3833,6 @@
               },
               {
                 "time": "14:00"
-              },
-              {
-                "time": "15:00"
               },
               {
                 "time": "16:00"
