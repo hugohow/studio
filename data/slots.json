@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:58:12.844Z",
+  "generatedAt": "2026-12-14T16:03:20.899Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -1254,11 +1254,6 @@
             "Table de mixage Yamaha MG10"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "17:00"
-              }
-            ],
             "2026-12-15": [
               {
                 "time": "10:00"
@@ -18048,11 +18043,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "17:00"
-              }
-            ],
             "2026-12-15": [
               {
                 "time": "14:30"
@@ -18963,11 +18953,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "17:00"
-              }
-            ],
             "2026-12-15": [
               {
                 "time": "10:00"
@@ -19136,9 +19121,6 @@
           ],
           "days": {
             "2026-12-14": [
-              {
-                "time": "17:00"
-              },
               {
                 "time": "17:30"
               },
