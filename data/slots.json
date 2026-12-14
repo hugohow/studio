@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:52:01.960Z",
+  "generatedAt": "2026-12-14T20:07:39.436Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -2112,11 +2112,6 @@
             "https://wackedlive.fr/wp-content/uploads/2024/03/IMG_4168-scaled.jpg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "23:00"
-              }
-            ],
             "2026-12-15": [
               {
                 "time": "10:00"
@@ -6265,11 +6260,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-11-image-4.jpeg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-15": [
               {
                 "time": "16:00"
@@ -6706,11 +6696,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-12-image-4.jpeg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "13:00"
@@ -7250,11 +7235,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-13-image-3.jpeg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-15": [
               {
                 "time": "12:00"
@@ -8139,11 +8119,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-15-image-2.jpeg"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-16": [
               {
                 "time": "10:00"
@@ -14720,24 +14695,10 @@
           "days": {
             "2026-12-14": [
               {
-                "time": "21:00"
-              },
-              {
                 "time": "21:30"
               },
               {
                 "time": "22:00"
-              }
-            ],
-            "2026-12-15": [
-              {
-                "time": "16:00"
-              },
-              {
-                "time": "16:30"
-              },
-              {
-                "time": "17:00"
               }
             ],
             "2026-12-18": [
@@ -17166,9 +17127,6 @@
           ],
           "days": {
             "2026-12-15": [
-              {
-                "time": "10:30"
-              },
               {
                 "time": "13:30"
               },
