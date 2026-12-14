@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:00:28.528Z",
+  "generatedAt": "2026-12-14T18:05:32.164Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7322,9 +7322,6 @@
               }
             ],
             "2026-12-16": [
-              {
-                "time": "10:00"
-              },
               {
                 "time": "16:30"
               },
@@ -19066,11 +19063,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/amplis_-_studio_6.png"
           ],
           "days": {
-            "2026-12-14": [
-              {
-                "time": "19:00"
-              }
-            ],
             "2026-12-16": [
               {
                 "time": "18:00"
