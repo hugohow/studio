@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:19:25.945Z",
+  "generatedAt": "2026-12-16T21:34:45.424Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -9651,6 +9651,18 @@
               },
               {
                 "time": "14:00"
+              },
+              {
+                "time": "14:30"
+              },
+              {
+                "time": "15:00"
+              },
+              {
+                "time": "15:30"
+              },
+              {
+                "time": "16:00"
               }
             ],
             "2026-12-21": [
@@ -17147,11 +17159,6 @@
             "http://www.studiohbs.com/img/solo_hbs.jpg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "21:00"
@@ -17842,11 +17849,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "13:00"
@@ -17981,11 +17983,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "13:30"
@@ -18249,11 +18246,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "12:00"
@@ -18448,11 +18440,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "10:00"
@@ -18538,11 +18525,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/amplis_-_studio_6.png"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "10:00"
