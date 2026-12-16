@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:54:03.802Z",
+  "generatedAt": "2026-12-16T21:14:20.815Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7058,11 +7058,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-13-image-3.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "12:00"
@@ -7680,11 +7675,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-14-image-3.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -8004,11 +7994,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-15-image-2.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "10:00"
@@ -8799,11 +8784,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-16-image-3.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "19:00"
@@ -10157,11 +10137,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-18-image-3.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "22:00"
@@ -13202,11 +13177,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-21-image-3.jpeg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "22:00"
@@ -17188,9 +17158,6 @@
           "days": {
             "2026-12-16": [
               {
-                "time": "22:00"
-              },
-              {
                 "time": "22:30"
               }
             ],
@@ -17539,11 +17506,6 @@
             "http://www.studiohbs.com/img/petit_hbs.jpg"
           ],
           "days": {
-            "2026-12-16": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-17": [
               {
                 "time": "14:00"
@@ -17891,9 +17853,6 @@
           "days": {
             "2026-12-16": [
               {
-                "time": "22:00"
-              },
-              {
                 "time": "22:30"
               }
             ],
@@ -18032,9 +17991,6 @@
           ],
           "days": {
             "2026-12-16": [
-              {
-                "time": "22:00"
-              },
               {
                 "time": "22:30"
               }
@@ -18304,9 +18260,6 @@
           "days": {
             "2026-12-16": [
               {
-                "time": "22:00"
-              },
-              {
                 "time": "22:30"
               }
             ],
@@ -18506,9 +18459,6 @@
           "days": {
             "2026-12-16": [
               {
-                "time": "22:00"
-              },
-              {
                 "time": "22:30"
               }
             ],
@@ -18598,9 +18548,6 @@
           ],
           "days": {
             "2026-12-16": [
-              {
-                "time": "22:00"
-              },
               {
                 "time": "22:30"
               }
