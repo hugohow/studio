@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:59:13.188Z",
+  "generatedAt": "2026-12-17T21:09:19.955Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -3816,11 +3816,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-1-image-4.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-20": [
               {
                 "time": "10:00"
@@ -3911,11 +3906,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-2-image-3.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "12:00"
@@ -4979,11 +4969,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-4-image-3.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "10:00"
@@ -7763,18 +7748,6 @@
           "days": {
             "2026-12-18": [
               {
-                "time": "10:00"
-              },
-              {
-                "time": "10:30"
-              },
-              {
-                "time": "11:00"
-              },
-              {
-                "time": "11:30"
-              },
-              {
                 "time": "12:00"
               },
               {
@@ -10281,11 +10254,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-18-image-3.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "17:00"
@@ -11160,11 +11128,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-19-image-3.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "15:00"
@@ -12175,11 +12138,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-20-image-2.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -13328,11 +13286,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-21-image-3.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "17:30"
@@ -14590,11 +14543,6 @@
             "http://www.studiohbs.com/img/grand2_hbs.jpg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "10:30"
@@ -18102,9 +18050,6 @@
           "days": {
             "2026-12-17": [
               {
-                "time": "22:00"
-              },
-              {
                 "time": "22:30"
               }
             ],
@@ -18429,9 +18374,6 @@
           "days": {
             "2026-12-17": [
               {
-                "time": "22:00"
-              },
-              {
                 "time": "22:30"
               }
             ],
@@ -18535,9 +18477,6 @@
           ],
           "days": {
             "2026-12-17": [
-              {
-                "time": "22:00"
-              },
               {
                 "time": "22:30"
               }
