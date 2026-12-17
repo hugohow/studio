@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:27:42.157Z",
+  "generatedAt": "2026-12-17T21:45:05.238Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7732,6 +7732,9 @@
           ],
           "days": {
             "2026-12-18": [
+              {
+                "time": "12:00"
+              },
               {
                 "time": "16:00"
               },
@@ -18054,11 +18057,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "10:00"
@@ -18378,11 +18376,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "10:00"
@@ -18482,11 +18475,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-17": [
-              {
-                "time": "22:30"
-              }
-            ],
             "2026-12-18": [
               {
                 "time": "10:00"
