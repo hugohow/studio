@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:58:15.423Z",
+  "generatedAt": "2026-12-18T20:17:04.550Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -22,11 +22,6 @@
             "Table de mixage Yamaha MG16XU, micros Shure SM58, enceintes"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -159,9 +154,6 @@
               },
               {
                 "time": "17:00"
-              },
-              {
-                "time": "18:00"
               },
               {
                 "time": "21:00"
@@ -884,11 +876,6 @@
             "Table de mixage Yamaha MG12XU, micros Shure SM58, enceintes"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -1357,11 +1344,6 @@
             "Table de mixage Yamaha MG10"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -1812,11 +1794,6 @@
             "Table de mixage Yamaha MG10"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -2771,11 +2748,6 @@
             "https://wackedlive.fr/wp-content/uploads/2024/01/STUDIO-2-BASS-SIDE.jpg"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "23:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -3289,11 +3261,6 @@
             "https://wackedlive.fr/wp-content/uploads/2024/01/STUDIO-3-10-GA.jpg"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "23:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "13:00"
@@ -4266,33 +4233,6 @@
             "2026-12-19": [
               {
                 "time": "12:00"
-              },
-              {
-                "time": "12:30"
-              },
-              {
-                "time": "13:00"
-              },
-              {
-                "time": "13:30"
-              },
-              {
-                "time": "14:00"
-              },
-              {
-                "time": "14:30"
-              },
-              {
-                "time": "15:00"
-              },
-              {
-                "time": "15:30"
-              },
-              {
-                "time": "16:00"
-              },
-              {
-                "time": "16:30"
               },
               {
                 "time": "17:00"
@@ -15404,17 +15344,6 @@
             "http://www.studiohbs.com/img/grand_hbs.jpg"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              },
-              {
-                "time": "21:30"
-              },
-              {
-                "time": "22:00"
-              }
-            ],
             "2026-12-20": [
               {
                 "time": "11:00"
@@ -16733,18 +16662,13 @@
           "days": {
             "2026-12-18": [
               {
+                "time": "21:30"
+              },
+              {
+                "time": "22:00"
+              },
+              {
                 "time": "22:30"
-              }
-            ],
-            "2026-12-19": [
-              {
-                "time": "18:00"
-              },
-              {
-                "time": "18:30"
-              },
-              {
-                "time": "19:00"
               }
             ],
             "2026-12-20": [
@@ -17471,9 +17395,6 @@
           "days": {
             "2026-12-18": [
               {
-                "time": "21:00"
-              },
-              {
                 "time": "21:30"
               },
               {
@@ -17766,11 +17687,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -17823,11 +17739,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
@@ -17913,11 +17824,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "14:00"
@@ -18065,11 +17971,6 @@
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/amplis_-_studio_6.png"
           ],
           "days": {
-            "2026-12-18": [
-              {
-                "time": "21:00"
-              }
-            ],
             "2026-12-19": [
               {
                 "time": "10:00"
