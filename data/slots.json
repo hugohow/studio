@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:57:20.209Z",
+  "generatedAt": "2026-12-19T13:08:05.825Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -410,9 +410,6 @@
           ],
           "days": {
             "2026-12-19": [
-              {
-                "time": "14:00"
-              },
               {
                 "time": "15:00"
               },
@@ -2346,9 +2343,6 @@
           "days": {
             "2026-12-19": [
               {
-                "time": "16:00"
-              },
-              {
                 "time": "17:00"
               },
               {
@@ -3323,9 +3317,6 @@
           ],
           "days": {
             "2026-12-19": [
-              {
-                "time": "16:00"
-              },
               {
                 "time": "17:00"
               },
@@ -8844,9 +8835,6 @@
           ],
           "days": {
             "2026-12-19": [
-              {
-                "time": "14:00"
-              },
               {
                 "time": "19:00"
               },
@@ -17928,9 +17916,6 @@
           "days": {
             "2026-12-19": [
               {
-                "time": "14:00"
-              },
-              {
                 "time": "14:30"
               },
               {
@@ -17980,9 +17965,6 @@
           "days": {
             "2026-12-19": [
               {
-                "time": "14:00"
-              },
-              {
                 "time": "14:30"
               },
               {
@@ -18018,13 +18000,7 @@
           "photos": [
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/dsc02633.jpg"
           ],
-          "days": {
-            "2026-12-19": [
-              {
-                "time": "14:00"
-              }
-            ]
-          }
+          "days": {}
         },
         {
           "studio": "Studio 5 - 8 personnes",
@@ -18043,13 +18019,7 @@
           "photos": [
             "https://fgo-barbara.fr/sites/default/files/fgosite/ged/studio_5.jpeg"
           ],
-          "days": {
-            "2026-12-19": [
-              {
-                "time": "14:00"
-              }
-            ]
-          }
+          "days": {}
         },
         {
           "studio": "Studio 6 - 16 personnes",
