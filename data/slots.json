@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:44:16.361Z",
+  "generatedAt": "2026-12-24T12:04:34.866Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7286,11 +7286,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-3-image-3.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "14:30"
@@ -10554,11 +10549,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-15-image-2.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "10:00"
@@ -11095,11 +11085,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-16-image-3.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "13:00"
@@ -11849,11 +11834,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-17-image-2.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "10:00"
@@ -12991,11 +12971,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-19-image-3.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "10:00"
@@ -13766,11 +13741,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-20-image-2.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "10:00"
@@ -14909,11 +14879,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-21-image-3.jpeg"
           ],
           "days": {
-            "2026-12-24": [
-              {
-                "time": "13:00"
-              }
-            ],
             "2026-12-26": [
               {
                 "time": "10:00"
