@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:40:23.799Z",
+  "generatedAt": "2026-12-27T21:45:29.376Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7335,13 +7335,7 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-1-image-3.jpeg",
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-1-image-4.jpeg"
           ],
-          "days": {
-            "2026-12-28": [
-              {
-                "time": "10:00"
-              }
-            ]
-          }
+          "days": {}
         },
         {
           "studio": "STUDIO B (P.A)",
