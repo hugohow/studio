@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:16:16.347Z",
+  "generatedAt": "2026-12-28T17:21:11.227Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -7683,6 +7683,14 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-3-image-3.jpeg"
           ],
           "days": {
+            "2026-12-28": [
+              {
+                "time": "19:00"
+              },
+              {
+                "time": "20:00"
+              }
+            ],
             "2026-12-29": [
               {
                 "time": "10:00"
@@ -10018,11 +10026,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-13-image-3.jpeg"
           ],
           "days": {
-            "2026-12-28": [
-              {
-                "time": "20:00"
-              }
-            ],
             "2026-12-29": [
               {
                 "time": "20:00"
@@ -10828,11 +10831,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-15-image-2.jpeg"
           ],
           "days": {
-            "2026-12-28": [
-              {
-                "time": "20:00"
-              }
-            ],
             "2026-12-29": [
               {
                 "time": "10:00"
@@ -12533,6 +12531,14 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-18-image-3.jpeg"
           ],
           "days": {
+            "2026-12-28": [
+              {
+                "time": "19:00"
+              },
+              {
+                "time": "20:00"
+              }
+            ],
             "2026-12-29": [
               {
                 "time": "10:00"
