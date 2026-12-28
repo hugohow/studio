@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:49:37.745Z",
+  "generatedAt": "2026-12-28T16:10:00.656Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -11400,11 +11400,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-16-image-3.jpeg"
           ],
           "days": {
-            "2026-12-28": [
-              {
-                "time": "17:00"
-              }
-            ],
             "2026-12-29": [
               {
                 "time": "10:00"
@@ -13367,11 +13362,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-19-image-3.jpeg"
           ],
           "days": {
-            "2026-12-28": [
-              {
-                "time": "17:00"
-              }
-            ],
             "2026-12-29": [
               {
                 "time": "10:00"
@@ -14107,11 +14097,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-20-image-2.jpeg"
           ],
           "days": {
-            "2026-12-28": [
-              {
-                "time": "17:00"
-              }
-            ],
             "2026-12-29": [
               {
                 "time": "10:00"
@@ -14121,30 +14106,6 @@
               },
               {
                 "time": "11:00"
-              },
-              {
-                "time": "11:30"
-              },
-              {
-                "time": "12:00"
-              },
-              {
-                "time": "12:30"
-              },
-              {
-                "time": "13:00"
-              },
-              {
-                "time": "13:30"
-              },
-              {
-                "time": "14:00"
-              },
-              {
-                "time": "14:30"
-              },
-              {
-                "time": "15:00"
               },
               {
                 "time": "15:30"
@@ -16436,9 +16397,6 @@
           "days": {
             "2026-12-28": [
               {
-                "time": "17:00"
-              },
-              {
                 "time": "17:30"
               },
               {
@@ -17155,9 +17113,6 @@
           ],
           "days": {
             "2026-12-28": [
-              {
-                "time": "17:00"
-              },
               {
                 "time": "20:00"
               },
@@ -18409,15 +18364,6 @@
                 "time": "13:00"
               },
               {
-                "time": "13:30"
-              },
-              {
-                "time": "14:00"
-              },
-              {
-                "time": "14:30"
-              },
-              {
                 "time": "15:00"
               },
               {
@@ -18932,9 +18878,6 @@
           ],
           "days": {
             "2026-12-28": [
-              {
-                "time": "17:00"
-              },
               {
                 "time": "17:30"
               },
