@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T16:21:30.527Z",
+  "generatedAt": "2027-01-02T16:41:54.573Z",
   "durationH": 1,
   "monthsLoad": 1,
   "venues": [
@@ -11241,14 +11241,6 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-15-image-2.jpeg"
           ],
           "days": {
-            "2027-01-02": [
-              {
-                "time": "17:30"
-              },
-              {
-                "time": "18:00"
-              }
-            ],
             "2027-01-03": [
               {
                 "time": "10:00"
@@ -12263,6 +12255,11 @@
             "https://studio-bleu-images-production.s3.eu-west-3.amazonaws.com/studios/studio-18-image-3.jpeg"
           ],
           "days": {
+            "2027-01-02": [
+              {
+                "time": "18:00"
+              }
+            ],
             "2027-01-04": [
               {
                 "time": "10:00"
@@ -13045,21 +13042,6 @@
               }
             ],
             "2027-01-05": [
-              {
-                "time": "14:00"
-              },
-              {
-                "time": "14:30"
-              },
-              {
-                "time": "15:00"
-              },
-              {
-                "time": "15:30"
-              },
-              {
-                "time": "16:00"
-              },
               {
                 "time": "22:00"
               }
@@ -14975,9 +14957,6 @@
           "days": {
             "2027-01-02": [
               {
-                "time": "17:30"
-              },
-              {
                 "time": "18:00"
               }
             ],
@@ -15014,24 +14993,6 @@
               }
             ],
             "2027-01-04": [
-              {
-                "time": "10:00"
-              },
-              {
-                "time": "10:30"
-              },
-              {
-                "time": "11:00"
-              },
-              {
-                "time": "11:30"
-              },
-              {
-                "time": "12:00"
-              },
-              {
-                "time": "12:30"
-              },
               {
                 "time": "13:00"
               },
